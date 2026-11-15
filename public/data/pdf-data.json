@@ -1,5 +1,5 @@
 {
-  "lastValidated": "2026-11-08T04:46:40.033626",
+  "lastValidated": "2026-11-15T05:07:45.714309",
   "metadata": {
     "version": "2.0",
     "categories": [
@@ -104,7 +104,7 @@
         "color": "#95a5a6"
       }
     ],
-    "lastUpdated": "2026-11-08T04:46:40.269Z"
+    "lastUpdated": "2026-11-15T05:07:45.953Z"
   },
   "pdfs": [
     {
@@ -44056,6 +44056,88 @@
       "source": "unknown",
       "yearPublished": null,
       "pages": null
+    },
+    {
+      "id": "pdf6160171",
+      "url": "https://smlbook.org/book/sml-book-draft-latest.pdf",
+      "title": "Sml Book Draft Latest",
+      "dateAdded": "2026-11-15",
+      "lastChecked": "2026-11-15",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "sizeMB": 9.96,
+      "categories": [
+        "ai"
+      ],
+      "tags": [
+        "machine",
+        "learning"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null
+    },
+    {
+      "id": "pdf5860298",
+      "url": "https://www.cisa.gov/sites/default/files/2026-08/cisa-vulnerability-review-fy-2024-2025-508.pdf",
+      "title": "Cisa Vulnerability Review Fy 2024 2025 508",
+      "dateAdded": "2026-11-15",
+      "lastChecked": "2026-11-15",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "sizeMB": 0,
+      "categories": [
+        "security"
+      ],
+      "tags": [
+        "vulnerabilities"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null
+    },
+    {
+      "id": "pdf4773270",
+      "url": "https://www.eecs.yorku.ca/~papaggel/courses/eecs3421/docs/lectures/11-nosql.pdf",
+      "title": "11 Nosql",
+      "dateAdded": "2026-11-15",
+      "lastChecked": "2026-11-15",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "sizeMB": 2.09,
+      "categories": [
+        "databases"
+      ],
+      "tags": [
+        "nosql"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null
+    },
+    {
+      "id": "pdf9308712",
+      "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Game%20Design.pdf",
+      "title": "Game Design",
+      "dateAdded": "2026-11-15",
+      "lastChecked": "2026-11-15",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "pages": 0,
+      "sizeMB": 7.1,
+      "categories": [
+        "gaming"
+      ],
+      "tags": [
+        "game",
+        "design"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null
     }
   ]
 }
