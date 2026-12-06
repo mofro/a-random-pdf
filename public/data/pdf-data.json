@@ -1,5 +1,5 @@
 {
-  "lastValidated": "2026-11-29T05:59:07.657233",
+  "lastValidated": "2026-12-06T06:10:15.118051",
   "metadata": {
     "version": "2.0",
     "categories": [
@@ -104,7 +104,7 @@
         "color": "#95a5a6"
       }
     ],
-    "lastUpdated": "2026-11-29T05:59:20.886Z"
+    "lastUpdated": "2026-12-06T06:10:15.359Z"
   },
   "pdfs": [
     {
@@ -44215,6 +44215,27 @@
       ],
       "tags": [
         "privacy"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null
+    },
+    {
+      "id": "pdf9183807",
+      "url": "https://anurag.ac.in/wp-content/uploads/2024/09/SOFTWARE-ENGINEERING.pdf",
+      "title": "SOFTWARE ENGINEERING",
+      "dateAdded": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "sizeMB": 3.88,
+      "categories": [
+        "programming"
+      ],
+      "tags": [
+        "software",
+        "engineering"
       ],
       "author": "Unknown",
       "source": "unknown",
