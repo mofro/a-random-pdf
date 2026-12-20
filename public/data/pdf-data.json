@@ -1,5 +1,5 @@
 {
-  "lastValidated": "2026-12-13T12:03:18.679276",
+  "lastValidated": "2026-12-20T04:00:17.706647",
   "metadata": {
     "version": "2.0",
     "categories": [
@@ -104,7 +104,7 @@
         "color": "#95a5a6"
       }
     ],
-    "lastUpdated": "2026-12-13T12:03:30.201Z"
+    "lastUpdated": "2026-12-20T04:00:17.939Z"
   },
   "pdfs": [
     {
@@ -44236,6 +44236,87 @@
       "tags": [
         "software",
         "engineering"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null
+    },
+    {
+      "id": "pdf9647375",
+      "url": "https://web.mit.edu/18.417/doc/pydocs/tut.pdf",
+      "title": "Tut",
+      "dateAdded": "2026-12-20",
+      "lastChecked": "2026-12-20",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "sizeMB": 0.22,
+      "categories": [
+        "programming"
+      ],
+      "tags": [
+        "python"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null
+    },
+    {
+      "id": "pdf4217378",
+      "url": "https://cs.uwaterloo.ca/~eblais/assets/pdf/cs341.pdf",
+      "title": "Cs341",
+      "dateAdded": "2026-12-20",
+      "lastChecked": "2026-12-20",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "sizeMB": 1.51,
+      "categories": [
+        "programming"
+      ],
+      "tags": [
+        "algorithms"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null
+    },
+    {
+      "id": "pdf8125631",
+      "url": "https://www2.cs.arizona.edu/classes/cs436/fall17/Sethi-Book-170712.pdf",
+      "title": "Sethi Book 170712",
+      "dateAdded": "2026-12-20",
+      "lastChecked": "2026-12-20",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "sizeMB": 7.08,
+      "categories": [
+        "programming"
+      ],
+      "tags": [
+        "software",
+        "engineering"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null
+    },
+    {
+      "id": "pdf8789109",
+      "url": "https://www.csusm.edu/cybersec-hub/documents/cybersecurity_concepts.pdf",
+      "title": "Cybersecurity Concepts",
+      "dateAdded": "2026-12-20",
+      "lastChecked": "2026-12-20",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "sizeMB": 1.48,
+      "categories": [
+        "security"
+      ],
+      "tags": [
+        "cybersecurity"
       ],
       "author": "Unknown",
       "source": "unknown",
