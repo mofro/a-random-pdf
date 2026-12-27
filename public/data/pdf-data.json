@@ -1,5 +1,5 @@
 {
-  "lastValidated": "2026-12-20T04:00:17.706647",
+  "lastValidated": "2026-12-27T04:39:59.665657",
   "metadata": {
     "version": "2.0",
     "categories": [
@@ -104,7 +104,7 @@
         "color": "#95a5a6"
       }
     ],
-    "lastUpdated": "2026-12-20T04:00:17.939Z"
+    "lastUpdated": "2026-12-27T04:39:59.907Z"
   },
   "pdfs": [
     {
@@ -44317,6 +44317,48 @@
       ],
       "tags": [
         "cybersecurity"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null
+    },
+    {
+      "id": "pdf7802376",
+      "url": "https://ntrs.nasa.gov/api/citations/20240007096/downloads/Public_ISWE%20for_RevD_Public.pdf",
+      "title": "Public ISWE For RevD Public",
+      "dateAdded": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "categories": [
+        "programming"
+      ],
+      "tags": [
+        "software",
+        "engineering"
+      ],
+      "author": "Unknown",
+      "source": "unknown",
+      "yearPublished": null,
+      "pages": null,
+      "sizeMB": null
+    },
+    {
+      "id": "pdf3414532",
+      "url": "https://www.cto.mil/wp-content/uploads/2026/02/SWE-Info_Sheet-Jan2026.pdf",
+      "title": "SWE Info Sheet Jan2026",
+      "dateAdded": "2026-12-27",
+      "lastChecked": "2026-12-27",
+      "isAvailable": true,
+      "lastStatus": 200,
+      "sizeMB": 1.49,
+      "categories": [
+        "programming"
+      ],
+      "tags": [
+        "software",
+        "engineering"
       ],
       "author": "Unknown",
       "source": "unknown",
